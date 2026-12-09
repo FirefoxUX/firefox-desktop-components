@@ -652,7 +652,6 @@
     --promo-background-color-vibrant: light-dark(var(--color-violet-desaturated-10), var(--color-violet-desaturated-70));
     --promo-border: var(--promo-border-width) solid var(--promo-border-color);
     --promo-border-color: color-mix(in lch, currentColor 12%, transparent);
-    --promo-border-color-vibrant: var(--promo-border-color);
     --promo-border-radius: var(--border-radius-medium);
     --promo-border-width: var(--border-width);
     --promo-heading-text-color: var(--promo-message-text-color);
@@ -744,8 +743,8 @@
     /** table **/
     --table-background-color: light-dark(#f8f8fa, rgb(35, 34, 43));
     --table-border-color: color-mix(in srgb, currentColor 41%, transparent);
-    --table-header-background-color: var(--color-accent-primary);
-    --table-header-text-color: light-dark(var(--color-white), var(--color-gray-100));
+    --table-header-background-color: light-dark(var(--color-gray-20), var(--color-gray-60));
+    --table-header-text-color: var(--text-color);
     --table-row-background-color: var(--background-color-canvas);
     /* TODO Bug 1821203 - Gray use needs to be consolidated */
     --table-row-background-color-alternate: light-dark(var(--color-gray-20), var(--color-gray-65));
