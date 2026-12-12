@@ -1,0 +1,7 @@
+import{n as e}from"./rolldown-runtime-sJBDdmOt.js";import{f as t,u as n}from"./lit.all-Co4HOUmF.js";import{t as r}from"./smartwindow-digest-toast-DmpKjif_.js";var i,a,o,s,c,l,u,d;function f(){return(f=e((()=>{t(),r(),window.MozXULElement.insertFTLIfNeeded(`browser/aiWindow.ftl`),window.MozXULElement.insertFTLIfNeeded(`preview/aiWindow.ftl`),i={title:`Domain-specific UI Widgets/AI Window/Smartwindow Digest Toast`,component:`smartwindow-digest-toast`,argTypes:{frequency:{options:[`daily`,`weekly`,`on-demand`],control:{type:`select`}},mode:{options:[`default`,`edit`],control:{type:`select`}}}},a=({type:e,title:t,frequency:r,mode:i})=>n`
+  <smartwindow-digest-toast
+    type=${e}
+    mode=${i}
+    .digest=${{id:`story-digest`,title:t,schedule:{type:r}}}
+  ></smartwindow-digest-toast>
+`,o=a.bind({}),o.args={type:`success`,title:`Nutrition research and food news`,frequency:`daily`,mode:`default`},s=a.bind({}),s.args={...o.args,frequency:`weekly`},c=a.bind({}),c.args={...o.args,frequency:`on-demand`},l=a.bind({}),l.args={...o.args,title:`New nutrition research, dietary guidance and food news from around the world`},u=a.bind({}),u.args={...o.args,type:`error`,mode:`default`},d=a.bind({}),d.args={...o.args,type:`error`,mode:`edit`}})))()}f();export{u as CreateFailed,o as Daily,d as EditFailed,l as LongTitle,c as OnDemand,s as Weekly,i as default};
