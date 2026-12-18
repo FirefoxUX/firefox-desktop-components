@@ -1,0 +1,48 @@
+/* This Source Code Form is subject to the terms of the Mozilla Public
+ * License, v. 2.0. If a copy of the MPL was not distributed with this
+ * file, You can obtain one at http://mozilla.org/MPL/2.0/. */
+
+:host([mode="fullpage"]) smartwindow-digest-prompt {
+  display: inline-flex;
+  flex: 0 0 auto;
+  scroll-snap-align: start;
+}
+
+.sw-prompt-button.sw-digest-highlighted::part(button) {
+  /* stylelint-disable-next-line stylelint-plugin-mozilla/use-design-tokens */
+  box-shadow: var(--smartwindow-card-shadow-highlight);
+}
+
+/* The pill border is drawn by this pseudo-element in smartwindow-prompts.css. */
+.sw-prompt-button.sw-digest-highlighted::part(button)::before {
+  /* stylelint-disable-next-line stylelint-plugin-mozilla/use-design-tokens */
+  background: var(--smartwindow-card-border-hover);
+}
+
+smartwindow-digest-prompt .sw-prompt-button {
+  max-width: var(--size-layout-medium);
+  white-space: nowrap;
+}
+
+smartwindow-digest-prompt .sw-prompt-button::part(moz-button-label) {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-small);
+  min-width: 0;
+}
+
+.sw-digest-prompt-icon {
+  flex: none;
+  width: var(--icon-size);
+  height: var(--icon-size);
+  /* Nudge for the icon's offset sparkle. */
+  margin-block-start: 1px;
+  -moz-context-properties: fill, fill-opacity;
+  fill: currentColor;
+}
+
+.sw-digest-prompt-title {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
