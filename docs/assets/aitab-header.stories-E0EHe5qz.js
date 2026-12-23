@@ -1,0 +1,53 @@
+import{n as e}from"./rolldown-runtime-sJBDdmOt.js";import{_ as t,f as n,u as r}from"./lit.all-Co4HOUmF.js";import{c as i,o as a}from"./iframe-Cz6HX5Kd.js";import{t as o}from"./ai-grouped-chip-container-CC1OSr4T.js";import{n as s,t as c}from"./aitab-base-LRrPNNS5.js";import{n as l,t as u}from"./aitab-story-font-Czr8xWXy.js";import{t as d}from"./aitab-page-actions-B7PpWcGh.js";var f;function p(){return(p=e((()=>{f=``+new URL(`aitab-header-ByCtMXE2.css`,import.meta.url).href})))()}var m;function h(){return(h=e((()=>{s(),p(),n(),i(),o(),d(),m=class extends a{static properties={createdAt:{type:String},title:{type:String},references:{type:Array},refreshing:{type:Boolean},editable:{type:Boolean}};constructor(){super(),this.createdAt=``,this.title=``,this.references=[],this.refreshing=!1,this.editable=!0}#e(){return this.createdAt?r`<span class="aitab-eyebrow">${this.createdAt}</span>`:t}#t(){if(!this.references.length)return t;let e=this.references.map(e=>({url:e.href,label:e.title||e.href,iconSrc:e.favicon??``}));return r`<ai-grouped-chip-container
+      class="aitab-references"
+      .chips=${e}
+      .chipsLabel=${`smart-window-aitab-sources-count`}
+      openLinkEvent="AITab:OpenLink"
+    ></ai-grouped-chip-container>`}render(){return r`
+      <link
+        rel="stylesheet"
+        href="${c}"
+      />
+      <link
+        rel="stylesheet"
+        href="${f}"
+      />
+      <header class="aitab-header">
+        <img
+          class="aitab-header-logo"
+          src="chrome://branding/content/about-logo.svg"
+          alt=""
+        />
+        <div class="aitab-header-text">
+          ${this.#e()}
+          <h1 class="aitab-title">${this.title}</h1>
+        </div>
+        <div class="aitab-header-end">
+          ${this.#t()}
+          <aitab-page-actions
+            class="aitab-header-actions"
+            ?refreshing=${this.refreshing}
+            .editable=${this.editable}
+          ></aitab-page-actions>
+        </div>
+      </header>
+    `}},customElements.define(`aitab-header`,m)})))()}var g,_,v,y,b,x,S,C;function w(){return(w=e((()=>{n(),h(),u(),g={title:`Domain-specific UI Widgets/AI Window/AI Tab Header`,component:`aitab-header`,decorators:[l],argTypes:{createdAt:{control:{type:`text`}},title:{control:{type:`text`}},refreshing:{control:{type:`boolean`}}},parameters:{fluent:`
+smart-window-context-chips-tag-count = { $tags ->
+    [one] { $tags } Tag
+   *[other] { $tags } Tags
+}
+aitab-page-refresh-sources =
+    .label = Refresh sources
+aitab-page-refreshing-sources =
+    .label = Refreshing sources
+aitab-page-delete =
+    .aria-label = Delete page
+    .title = Delete page
+    `}},_=[{title:`energy.gov`,href:`https://energy.gov`,favicon:`chrome://branding/content/about-logo.svg`},{title:`NEEP`,href:`https://neep.org`,favicon:`chrome://branding/content/icon16.png`},{title:`r/heatpumps`,href:`https://reddit.com/r/heatpumps`,favicon:`chrome://global/skin/icons/defaultFavicon.svg`},{title:`Yelp`,href:`https://yelp.com`,favicon:`chrome://branding/content/about-logo.svg`}],v=({createdAt:e,title:t,references:n,refreshing:i})=>r`
+  <aitab-header
+    .createdAt=${e}
+    .title=${t}
+    .references=${n}
+    ?refreshing=${i}
+  ></aitab-header>
+`,y=v.bind({}),y.args={createdAt:`Created today`,title:`Three days in Kanazawa`,references:_,refreshing:!1},b=v.bind({}),b.args={...y.args,refreshing:!0},x=v.bind({}),x.args={...y.args,createdAt:`Created Jul 31`},S=v.bind({}),S.args={createdAt:`Created today`,title:`Heat Pump for a 1940s House`,references:[],refreshing:!1},C=v.bind({}),C.args={createdAt:``,title:`Places to Stay on Niijima`,references:[],refreshing:!1}})))()}w();export{x as CreatedEarlier,y as Default,C as HeadingOnly,S as NoReferences,b as Refreshing,g as default};
